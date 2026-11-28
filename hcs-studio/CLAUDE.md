@@ -2,6 +2,7 @@
 
 Desktop image analysis for high-content cellular imaging. Full specification: `PROMPT.md`.
 Work proceeds phase by phase (PROMPT.md §9); stop for review after each phase.
+**Current state and open items with the user: `HANDOFF.md`** (read it when starting a new session).
 
 ## Rules
 
